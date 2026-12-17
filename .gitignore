@@ -16,6 +16,7 @@ __pycache__/
 # OS / Editor
 .DS_Store
 .vscode/
+*.twbr
 
 # 虛擬環境
 venv/
@@ -33,3 +34,5 @@ Thumbs.db
 *.swp
 *.swo
 
+logs/*.log
+logs/*.out
