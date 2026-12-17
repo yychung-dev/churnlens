@@ -1,0 +1,13 @@
+risk_tier,risk_tier_order,value_tier,value_tier_label,zone,zone_label,n,churners,churn_pct,avg_trans_amt,low_activity_pct,zero_util_pct,shallow_rel_pct,high_contact_pct,shallow_and_low_pct,contact_5plus_pct
+3+,3,1,Low,2_low_cost,Low-cost,412,351,85.19,1844,100.0,88.1,56.6,70.4,56.6,13.6
+3+,3,2,Mid,2_low_cost,Low-cost,105,75,71.43,2987,100.0,94.3,53.3,60.0,53.3,17.1
+3+,3,3,High,1_rescue,Rescue,50,44,88.0,6520,82.0,94.0,86.0,48.0,68.0,14.0
+2,2,1,Low,2_low_cost,Low-cost,1093,465,42.54,1799,99.8,46.1,13.7,40.3,13.7,4.8
+2,2,2,Mid,2_low_cost,Low-cost,440,117,26.59,3350,68.4,64.5,17.7,49.3,9.1,6.4
+2,2,3,High,1_rescue,Rescue,376,119,31.65,8118,15.2,85.6,81.4,17.8,9.0,4.8
+1,1,1,Low,4_monitor,Monitor,1801,249,13.83,1726,97.3,1.6,0.0,1.1,0.0,0.2
+1,1,2,Mid,4_monitor,Monitor,1320,60,4.55,3748,26.7,34.8,11.7,26.8,0.0,2.6
+1,1,3,High,3_deepen,Deepen,1695,109,6.43,8441,3.2,21.4,66.8,8.6,0.0,0.8
+0,0,1,Low,4_monitor,Monitor,70,3,4.29,2342,0.0,0.0,0.0,0.0,0.0,0.0
+0,0,2,Mid,4_monitor,Monitor,1511,0,0.0,3917,0.0,0.0,0.0,0.0,0.0,0.0
+0,0,3,High,3_deepen,Deepen,1254,35,2.79,6590,0.0,0.0,0.0,0.0,0.0,0.0
