@@ -1,0 +1,5 @@
+zone,zone_label,n,churners,churn_pct,avg_trans_amt,low_activity_pct,zero_util_pct,shallow_rel_pct,high_contact_pct,shallow_and_low_pct,contact_5plus_pct,churner_share_pct,customer_share_pct
+1_rescue,Rescue,426,163,38.3,7930,23.0,86.6,81.9,21.4,16.0,5.9,10.0,4.2
+2_low_cost,Low-cost,2050,1008,49.2,2202,93.1,61.0,25.2,49.3,23.4,7.5,62.0,20.2
+3_deepen,Deepen,2949,144,4.9,7654,1.8,12.3,38.4,5.0,0.0,0.5,8.9,29.1
+4_monitor,Monitor,4702,312,6.6,3006,44.7,10.4,3.3,8.0,0.0,0.8,19.2,46.4
